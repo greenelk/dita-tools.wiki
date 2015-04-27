@@ -18,7 +18,7 @@ The source is built using maven
  - Download and unzip the source https://github.com/greenelk/dita-tools/archive/master.zip 
  - cd to root of unzipped source
  - run _mvn package_
- - the build jar can be found in the newly-created **target** directory
+ - the built plugin jar can be found in the newly-created **target** directory
 
 ## Continuous Integration
 
